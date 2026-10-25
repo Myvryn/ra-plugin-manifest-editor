@@ -8,6 +8,12 @@ detail is in the git history.
 
 ---
 
+## 1.2.2 — 2026-10-25 (macOS only)
+
+- Fixed: the macOS installer no longer asks Apple Silicon Macs to install Rosetta first. The app itself was never the problem; the package just didn't say which kinds of Mac it runs on.
+- Fixed: the menu bar now says "RA Plugin Manifest Editor" instead of "Avalonia Application".
+- Windows is unchanged (still 1.2.0).
+
 ## 1.2.1 — 2026-09-29 (macOS only)
 
 - Fixed: the macOS app could not start. It was signed for the hardened
