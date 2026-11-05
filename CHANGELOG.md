@@ -8,6 +8,11 @@ detail is in the git history.
 
 ---
 
+## 1.2.3 — 2026-11-04 (macOS only)
+
+- Fixed: the app now runs on Intel Macs. Until now it was built for Apple Silicon only and would not open on an Intel Mac. It is now one app that runs on both, so the download is a bit bigger.
+- Windows is unchanged (still 1.2.0).
+
 ## 1.2.2 — 2026-10-25 (macOS only)
 
 - Fixed: the macOS installer no longer asks Apple Silicon Macs to install Rosetta first. The app itself was never the problem; the package just didn't say which kinds of Mac it runs on.
