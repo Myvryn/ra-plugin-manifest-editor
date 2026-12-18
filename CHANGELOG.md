@@ -8,6 +8,9 @@ detail is in the git history.
 
 ---
 
+## 1.2.4 — 2026-12-18 (Windows only)
+The Windows installer now shows the install folder page and remembers your choice for updates. The app itself is unchanged.
+
 ## 1.2.3 — 2026-11-04 (macOS only)
 
 - Fixed: the app now runs on Intel Macs. Until now it was built for Apple Silicon only and would not open on an Intel Mac. It is now one app that runs on both, so the download is a bit bigger.
